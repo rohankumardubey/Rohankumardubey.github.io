@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rohan Dubey&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 58, Total Commits  : 1106, Total PRs: 330, Total Issues: 47, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 58, Total Commits  : 1122, Total PRs: 337, Total Issues: 47, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 76.95920356848843;
+        stroke-dashoffset: 76.66752028092097;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >330</text>
+      >337</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
